@@ -1,8 +1,6 @@
-MINALOTO SE ONAJDA
-PO GLASA POZNA LI ME
-S KOQ SI NE E VAJNO
-WAJNOTO CHE MISLISH ME
-KATO NA HAZART PROIGRA ME
-VECHNO DA TE GUBQ RAZBOLQ ME
-NOVI PRAVILA OT SEGA SHTE SPAZVAM
-OTBLQZVAM TEBE TE OTKAZVAMMMM
+**lqtna julta roklq**
+<ul>
+  <li><a href="https://github.com/MVKoleva/pruskam-honorari/wiki">Home</a></li>
+</ul>
+
+**v uma mi se vurti**
